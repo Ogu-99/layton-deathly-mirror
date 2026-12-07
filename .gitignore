@@ -1,0 +1,21 @@
+.gradle/
+build/
+out/
+.idea/
+*.iml
+/lib/
+/saves/
+/run/
+*.log
+hs_err_pid*
+.DS_Store
+Thumbs.db
+
+# Original game data is supplied locally.
+/chapters/chapter-*/src/main/resources/tbl/
+/chapters/chapter-*/src/main/resources/ico_*.gif
+/chapters/chapter-*/src/main/resources/initial-save.sp
+*.sp
+*.jar
+!gradle/wrapper/gradle-wrapper.jar
+*.zip

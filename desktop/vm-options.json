@@ -1,0 +1,9 @@
+[
+  "--enable-native-access=ALL-UNNAMED",
+  "-Dfile.encoding=windows-31j",
+  "-Dopendoja.hostScale=3",
+  "-XX:+DisableExplicitGC",
+  "-XX:TieredStopAtLevel=1",
+  "-XX:-UseOnStackReplacement",
+  "-XX:-UseLoopInvariantCodeMotion"
+]
